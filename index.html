@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Expediente de Marca ESG — Brújula Privada</title>
+  <meta name="description" content="Formulario privado para preparar tu Brújula Privada ESG antes de la consulta con Eilen." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --stone:#C8B49A; --cream:#F8F4EC; --cream2:#EFE6D8; --cream3:#E5D8C7;
+      --body:#3D2010; --brown:#A0622A; --brownDark:#7B4F24; --leather:#5C2E0E;
+      --gold:#C9A646; --goldLight:#F5D78E; --black:#0A0A0A; --radius:26px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; min-height:100%; font-family:'DM Sans',system-ui,sans-serif; color:var(--body)}
+    body{
+      background-color:var(--stone);
+      background-image:linear-gradient(rgba(248,244,236,.08),rgba(200,180,154,.08)), url('assets/esg-stone-bg.webp');
+      background-size:cover; background-position:center; background-repeat:no-repeat;
+    }
+    @media(min-width:900px){body{background-attachment:fixed}}
+    button,input,textarea,select{font:inherit}
+    .shell{min-height:100vh; padding:22px 16px 34px; display:flex; justify-content:center; align-items:flex-start}
+    .app{width:min(860px,100%)}
+    .brandTop{display:flex; justify-content:center; align-items:center; padding:8px 0 22px}
+    .brandTop img{width:min(190px,42vw); height:auto; display:block; filter:drop-shadow(0 10px 18px rgba(92,46,14,.18))}
+    .card{background:rgba(248,244,236,.82); border:1px solid rgba(123,79,36,.22); border-radius:var(--radius); padding:clamp(24px,5vw,48px); box-shadow:0 24px 70px rgba(61,32,16,.18), inset 0 1px 0 rgba(255,255,255,.34)}
+    .eyebrow{text-align:center; font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:var(--brownDark); margin:0 0 16px; font-weight:600}
+    .progressTrack{height:8px; border-radius:999px; background:rgba(123,79,36,.15); overflow:hidden; margin:0 0 30px}
+    .progressFill{height:100%; width:0; background:linear-gradient(90deg,#7B4F24,#C9A646); border-radius:999px; transition:width .25s ease}
+    .step{display:none}.step.active{display:block}
+    h1,h2{font-family:'Cormorant Garamond',serif; font-weight:300; line-height:.98; letter-spacing:-.035em; margin:0 0 18px; color:var(--leather); text-shadow:0 2px 0 rgba(92,46,14,.09),0 15px 34px rgba(92,46,14,.16)}
+    h1{font-size:clamp(52px,13vw,96px); text-align:center}.titleGold{font-style:italic; background:linear-gradient(160deg,#1A0A02 0%,#8B6914 20%,#D4A017 36%,#F5D78E 48%,#FFFBF0 52%,#D4A017 66%,#8B6914 82%,#1A0A02 100%); -webkit-background-clip:text; background-clip:text; color:transparent}
+    h2{font-size:clamp(36px,9vw,66px)}
+    .lead{font-size:clamp(17px,2.4vw,21px); line-height:1.72; text-align:center; max-width:720px; margin:0 auto 26px; font-weight:500}
+    .note{background:linear-gradient(160deg,#0A0A0A,#1A1A1A); color:var(--cream); border:1px solid rgba(245,215,142,.28); border-radius:24px; padding:24px; line-height:1.65; margin:22px 0; box-shadow:0 20px 45px rgba(10,10,10,.22)}
+    .note strong{color:var(--goldLight); font-weight:600}
+    .field{margin:18px 0}.field label{display:block; font-size:13px; color:var(--brownDark); font-weight:600; letter-spacing:.03em; margin:0 0 8px}.required{color:var(--brown)}
+    input,textarea,select{width:100%; border:1px solid rgba(123,79,36,.26); border-radius:18px; background:rgba(248,244,236,.74); color:var(--body); padding:14px 15px; outline:none; box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+    textarea{min-height:118px; resize:vertical}.two{display:grid; grid-template-columns:1fr 1fr; gap:16px}@media(max-width:720px){.two{grid-template-columns:1fr}}
+    .checks{display:grid; grid-template-columns:1fr 1fr; gap:10px}.check{display:flex; gap:10px; align-items:flex-start; border:1px solid rgba(123,79,36,.2); border-radius:16px; padding:12px; background:rgba(248,244,236,.55)}.check input{width:auto; margin-top:3px}.check span{font-size:14px; line-height:1.35}@media(max-width:720px){.checks{grid-template-columns:1fr}}
+    .buttons{display:flex; gap:12px; flex-wrap:wrap; justify-content:space-between; margin-top:26px}.btn{appearance:none; text-decoration:none; border:1px solid rgba(245,215,142,.36); border-radius:999px; padding:15px 22px; min-height:54px; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; transition:transform .15s ease, box-shadow .15s ease; font-weight:600; text-align:center}.btn:hover{transform:translateY(-1px)}.btn.primary{background:linear-gradient(160deg,#0A0A0A,#171717); color:var(--cream); box-shadow:0 14px 30px rgba(10,10,10,.22)}.btn.secondary{background:rgba(248,244,236,.62); color:var(--body); border-color:rgba(123,79,36,.28)}.btn:disabled{opacity:.48; cursor:not-allowed}.buttons .btn{flex:1}@media(max-width:720px){.buttons .btn{width:100%; flex:auto}}
+    .summary{white-space:pre-wrap; background:rgba(239,230,216,.7); border:1px solid rgba(123,79,36,.22); border-radius:20px; padding:18px; max-height:360px; overflow:auto; line-height:1.55; font-size:14px}.small{font-size:13px; line-height:1.55; color:rgba(61,32,16,.72)}
+    .footer{display:flex; align-items:center; justify-content:center; gap:10px; text-align:center; margin:20px auto 0; color:rgba(61,32,16,.74); font-size:12px}.footer img{width:26px; height:auto; filter:drop-shadow(0 7px 9px rgba(92,46,14,.22))}
+    .hide{display:none!important}.error{color:#7B241C; font-weight:600; margin:12px 0 0; display:none}.error.show{display:block}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <main class="app">
+      <div class="brandTop"><img src="assets/esg-logo.png" alt="ESG Experience"></div>
+      <section class="card" aria-label="Formulario Expediente de Marca ESG">
+        <p class="eyebrow">ESG EXPERIENCE</p>
+        <div class="progressTrack"><div class="progressFill" id="progress"></div></div>
+
+        <section class="step active" data-step="0">
+          <h1>Expediente de <span class="titleGold">Marca</span></h1>
+          <p class="lead">Este formulario prepara tu Brújula Privada ESG. No busco respuestas perfectas. Busco entender qué estás construyendo, qué has intentado y qué camino tiene más sentido para ti ahora.</p>
+          <div class="note"><strong>Antes de empezar:</strong> responde con calma. Al final se genera un expediente listo para enviarme por WhatsApp y tendrás el botón para agendar tu consulta.</div>
+        </section>
+
+        <section class="step" data-step="1">
+          <h2>Datos de contacto</h2>
+          <div class="two">
+            <div class="field"><label>Nombre <span class="required">*</span></label><input id="nombre" required placeholder="Tu nombre"></div>
+            <div class="field"><label>Correo usado en la compra <span class="required">*</span></label><input id="correo" type="email" required placeholder="correo@email.com"></div>
+          </div>
+          <div class="two">
+            <div class="field"><label>Instagram o red principal</label><input id="instagram" placeholder="@usuario"></div>
+            <div class="field"><label>WhatsApp</label><input id="telefono" placeholder="Tu número"></div>
+          </div>
+          <div class="two">
+            <div class="field"><label>País / zona horaria</label><input id="zona" placeholder="Ej. Florida / EST"></div>
+            <div class="field"><label>Orden o referencia de compra</label><input id="orden" placeholder="Opcional"></div>
+          </div>
+        </section>
+
+        <section class="step" data-step="2">
+          <h2>Qué quieres construir</h2>
+          <div class="field"><label>¿Qué quieres construir ahora? <span class="required">*</span></label><select id="construir" required><option value="">Selecciona una opción</option><option>Marca personal</option><option>Negocio físico</option><option>Negocio digital</option><option>Producto digital</option><option>Servicio profesional</option><option>Personaje, avatar o cuenta animada</option><option>Todavía no lo tengo claro</option></select></div>
+          <div class="field"><label>Explícame tu idea con tus palabras <span class="required">*</span></label><textarea id="idea" required placeholder="Cuéntame qué tienes en mente..."></textarea></div>
+          <div class="field"><label>¿Qué te gustaría lograr en los próximos 30 días?</label><textarea id="meta30"></textarea></div>
+        </section>
+
+        <section class="step" data-step="3">
+          <h2>Tu momento actual</h2>
+          <div class="field"><label>¿Dónde sientes que estás ahora?</label><select id="momento"><option>Tengo una idea, pero no sé cómo ordenarla.</option><option>Ya publico, pero no veo claridad ni resultados.</option><option>Tengo conocimiento, pero no sé convertirlo en contenido.</option><option>Uso IA, pero todo se ve diferente.</option><option>He comprado cursos, pero no sé qué aplicar.</option><option>Tengo negocio, pero mi presencia digital no lo refleja.</option><option>Quiero vender, pero no sé presentar mi oferta.</option></select></div>
+          <div class="field"><label>¿Qué es lo que más te frustra ahora mismo?</label><textarea id="frustracion"></textarea></div>
+          <div class="field"><label>¿Qué has intentado antes?</label><textarea id="intentado"></textarea></div>
+          <div class="field"><label>¿Qué sientes que la gente todavía no entiende de ti o de tu proyecto?</label><textarea id="noEntiende"></textarea></div>
+        </section>
+
+        <section class="step" data-step="4">
+          <h2>Redes e IA</h2>
+          <div class="field"><label>¿Qué redes usas o quieres usar?</label><div class="checks" data-checks="redes"><label class="check"><input type="checkbox" value="Instagram"><span>Instagram</span></label><label class="check"><input type="checkbox" value="TikTok"><span>TikTok</span></label><label class="check"><input type="checkbox" value="Facebook"><span>Facebook</span></label><label class="check"><input type="checkbox" value="YouTube"><span>YouTube</span></label><label class="check"><input type="checkbox" value="Pinterest"><span>Pinterest</span></label><label class="check"><input type="checkbox" value="WhatsApp"><span>WhatsApp</span></label></div></div>
+          <div class="field"><label>¿Qué sabes hacer hoy en redes?</label><div class="checks" data-checks="redesSkill"><label class="check"><input type="checkbox" value="Grabar reels"><span>Grabar reels</span></label><label class="check"><input type="checkbox" value="Editar videos"><span>Editar videos</span></label><label class="check"><input type="checkbox" value="Crear carruseles"><span>Crear carruseles</span></label><label class="check"><input type="checkbox" value="Escribir captions"><span>Escribir captions</span></label><label class="check"><input type="checkbox" value="Usar Canva"><span>Usar Canva</span></label><label class="check"><input type="checkbox" value="Vender por DM"><span>Vender por DM</span></label><label class="check"><input type="checkbox" value="Nada con seguridad"><span>Nada con seguridad</span></label></div></div>
+          <div class="field"><label>¿Qué sabes hacer hoy con IA?</label><div class="checks" data-checks="iaSkill"><label class="check"><input type="checkbox" value="Crear imágenes"><span>Crear imágenes</span></label><label class="check"><input type="checkbox" value="Crear textos"><span>Crear textos</span></label><label class="check"><input type="checkbox" value="Crear videos"><span>Crear videos</span></label><label class="check"><input type="checkbox" value="Crear avatares"><span>Crear avatares</span></label><label class="check"><input type="checkbox" value="Crear prompts"><span>Crear prompts</span></label><label class="check"><input type="checkbox" value="Usar ChatGPT básico"><span>Usar ChatGPT básico</span></label><label class="check"><input type="checkbox" value="Todavía no sé usarla bien"><span>Todavía no sé usarla bien</span></label></div></div>
+          <div class="field"><label>¿Qué herramienta de IA usas más y para qué?</label><textarea id="herramientaIA"></textarea></div>
+        </section>
+
+        <section class="step" data-step="5">
+          <h2>Cursos y recursos</h2>
+          <div class="field"><label>¿Has comprado cursos, academias o guías antes?</label><textarea id="cursos" placeholder="Qué compraste y cómo te fue..."></textarea></div>
+          <div class="field"><label>¿Qué sentiste que te faltó para aplicarlo?</label><textarea id="faltoAplicar"></textarea></div>
+          <div class="field"><label>¿Qué NO quieres comprar ahora?</label><div class="checks" data-checks="noQuiere"><label class="check"><input type="checkbox" value="Otra academia larga"><span>Otra academia larga</span></label><label class="check"><input type="checkbox" value="Otra guía que no aplique"><span>Otra guía que no aplique</span></label><label class="check"><input type="checkbox" value="Prompts sueltos"><span>Prompts sueltos</span></label><label class="check"><input type="checkbox" value="Sistema caro sin entenderlo"><span>Sistema caro sin entenderlo</span></label><label class="check"><input type="checkbox" value="Exponer mi vida privada"><span>Exponer mi vida privada</span></label></div></div>
+        </section>
+
+        <section class="step" data-step="6">
+          <h2>Oferta y monetización</h2>
+          <div class="field"><label>¿Ya tienes algo que vender?</label><select id="vende"><option>Sí, producto digital</option><option>Sí, servicio</option><option>Sí, negocio físico</option><option>Sí, afiliado o recurso externo</option><option>Tengo ideas, pero nada listo</option><option>No sé qué vender todavía</option></select></div>
+          <div class="field"><label>¿Qué vendes o qué te gustaría vender?</label><textarea id="queVende"></textarea></div>
+          <div class="field"><label>¿A quién quieres ayudar?</label><textarea id="clienteIdeal"></textarea></div>
+          <div class="field"><label>¿Qué problema resuelve?</label><textarea id="problemaResuelve"></textarea></div>
+          <div class="field"><label>Precio actual o precio que quisieras cobrar</label><input id="precio"></div>
+        </section>
+
+        <section class="step" data-step="7">
+          <h2>Identidad visual</h2>
+          <div class="field"><label>¿Cómo se siente tu marca visualmente ahora?</label><select id="visualActual"><option>No tengo identidad visual.</option><option>Todo se ve diferente.</option><option>Tengo colores, pero no sistema.</option><option>Uso IA, pero no logro consistencia.</option><option>Tengo logo, pero no dirección.</option><option>No sé qué estilo me representa.</option></select></div>
+          <div class="field"><label>¿Quieres aparecer tú, usar IA, avatar o mezcla?</label><select id="presencia"><option>Quiero aparecer yo.</option><option>Quiero aparecer poco.</option><option>Quiero usar mi rostro con IA.</option><option>Quiero crear una gemela digital.</option><option>Quiero crear personaje.</option><option>Quiero mezclar persona real + IA.</option><option>No lo sé todavía.</option></select></div>
+          <div class="field"><label>Si tu marca pudiera verse como la imaginas, ¿cómo se vería?</label><textarea id="estiloImaginado"></textarea></div>
+          <div class="field"><label>¿Qué marcas, cuentas o estilos te inspiran?</label><textarea id="inspiracion"></textarea></div>
+        </section>
+
+        <section class="step" data-step="8">
+          <h2>Tiempo y decisión</h2>
+          <div class="field"><label>¿Cuánto tiempo real tienes por semana?</label><select id="tiempo"><option>1–2 horas</option><option>3–5 horas</option><option>6–10 horas</option><option>Más de 10 horas</option><option>Ahora mismo casi nada</option></select></div>
+          <div class="field"><label>¿Qué tipo de ayuda prefieres ahora?</label><select id="ayuda"><option>Aprender paso a paso</option><option>Que me digan exactamente qué hacer</option><option>Que me lo hagan</option><option>Tener una ruta y ejecutar sola</option><option>Tener acompañamiento cercano</option></select></div>
+          <div class="field"><label>¿Qué inversión se siente realista ahora?</label><select id="inversion"><option>Solo recursos gratis por ahora</option><option>$27–$50</option><option>$100–$200</option><option>$297 aproximadamente</option><option>$500 o más si es algo completo</option><option>No sé, necesito entender qué me conviene primero</option></select></div>
+          <div class="field"><label>Si esta consulta solo pudiera ayudarte a resolver una cosa, ¿qué tendría que ser?</label><textarea id="valorConsulta"></textarea></div>
+          <div class="field"><label>¿Qué te gustaría tener claro al terminar?</label><textarea id="claroFinal"></textarea></div>
+        </section>
+
+        <section class="step" data-step="9">
+          <h2>Revisión final</h2>
+          <p class="small">Revisa el expediente. Al continuar se activan los botones para copiarlo, enviarlo por WhatsApp y agendar tu consulta.</p>
+          <div class="summary" id="preview"></div>
+        </section>
+
+        <section class="step" data-step="10">
+          <h2>Expediente listo</h2>
+          <div class="note"><strong>Primero:</strong> envíame tu expediente por WhatsApp. <br><strong>Después:</strong> agenda tu consulta para que pueda revisarlo antes de la llamada.</div>
+          <div class="summary" id="finalSummary"></div>
+          <div class="buttons">
+            <button type="button" class="btn secondary" id="copyBtn" onclick="copyExpediente()">Copiar expediente</button>
+            <a class="btn primary" id="waBtn" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+            <a class="btn secondary" id="calBtn" href="#" target="_blank" rel="noopener">Agendar consulta</a>
+          </div>
+          <p class="small" id="calendarNote"></p>
+        </section>
+
+        <p class="error" id="errorBox">Completa los campos requeridos para continuar.</p>
+        <div class="buttons" id="navButtons">
+          <button type="button" class="btn secondary" id="prevBtn" onclick="goPrev()">Atrás</button>
+          <button type="button" class="btn primary" id="nextBtn" onclick="goNext()">Continuar</button>
+        </div>
+      </section>
+      <div class="footer"><img src="assets/esg-butterfly.png" alt="Mariposa Dorada ESG"><span>Creado por @eilensg para ESG Experience™ · La IA puede generar todo. Menos tu marca.</span></div>
+    </main>
+  </div>
+
+  <script>
+    const CONFIG={whatsappNumber:'17863038025', calendarUrl:'https://calendar.app.google/hwVfVnMCXvAmQuUa9'};
+    let current=0, expedienteText='';
+    const steps=[...document.querySelectorAll('.step')];
+    const progress=document.getElementById('progress');
+    const navButtons=document.getElementById('navButtons');
+    const prevBtn=document.getElementById('prevBtn');
+    const nextBtn=document.getElementById('nextBtn');
+    const errorBox=document.getElementById('errorBox');
+    function byId(id){return document.getElementById(id)}
+    function v(id){const el=byId(id); return el && el.value && el.value.trim()?el.value.trim():'No indicado'}
+    function checks(group){return [...document.querySelectorAll('[data-checks="'+group+'"] input:checked')].map(x=>x.value).join(', ')||'No indicado'}
+    function showStep(n){
+      current=Math.max(0,Math.min(n,steps.length-1));
+      steps.forEach((s,i)=>s.classList.toggle('active',i===current));
+      progress.style.width=(current/(steps.length-1))*100+'%';
+      prevBtn.style.visibility=current===0?'hidden':'visible';
+      nextBtn.textContent=current===steps.length-2?'Generar expediente':'Continuar';
+      navButtons.classList.toggle('hide', current===steps.length-1);
+      errorBox.classList.remove('show');
+      if(current===9) byId('preview').textContent=buildExpediente();
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    function validateCurrent(){
+      const required=[...steps[current].querySelectorAll('[required]')];
+      for(const el of required){
+        if(!el.value || !el.value.trim()){
+          errorBox.classList.add('show');
+          setTimeout(()=>{try{el.focus(); el.reportValidity&&el.reportValidity();}catch(e){}},30);
+          return false;
+        }
+      }
+      return true;
+    }
+    function goNext(){
+      if(!validateCurrent()) return;
+      if(current===steps.length-2){generateFinal(); return;}
+      showStep(current+1);
+    }
+    function goPrev(){showStep(current-1)}
+    function buildExpediente(){
+      const lines=[
+        'Hola Eilen, ya completé mi Expediente de Marca ESG para la Brújula Privada.','',
+        'EXPEDIENTE DE MARCA ESG','',
+        'DATOS',
+        'Nombre: '+v('nombre'),
+        'Correo usado en la compra: '+v('correo'),
+        'Instagram / red principal: '+v('instagram'),
+        'WhatsApp: '+v('telefono'),
+        'País / zona horaria: '+v('zona'),
+        'Orden / referencia: '+v('orden'),'',
+        'QUÉ QUIERO CONSTRUIR',
+        'Tipo de proyecto: '+v('construir'),
+        'Idea en mis palabras: '+v('idea'),
+        'Meta en 30 días: '+v('meta30'),'',
+        'MOMENTO ACTUAL',
+        'Dónde estoy: '+v('momento'),
+        'Mayor frustración: '+v('frustracion'),
+        'Qué he intentado: '+v('intentado'),
+        'Lo que todavía no se entiende: '+v('noEntiende'),'',
+        'REDES E IA',
+        'Redes: '+checks('redes'),
+        'Sé hacer en redes: '+checks('redesSkill'),
+        'Sé hacer con IA: '+checks('iaSkill'),
+        'Herramienta IA que uso: '+v('herramientaIA'),'',
+        'CURSOS Y RECURSOS',
+        'Cursos comprados: '+v('cursos'),
+        'Qué me faltó para aplicar: '+v('faltoAplicar'),
+        'Qué no quiero comprar ahora: '+checks('noQuiere'),'',
+        'OFERTA Y MONETIZACIÓN',
+        'Ya tengo algo que vender: '+v('vende'),
+        'Qué vendo o quiero vender: '+v('queVende'),
+        'A quién quiero ayudar: '+v('clienteIdeal'),
+        'Problema que resuelve: '+v('problemaResuelve'),
+        'Precio actual o deseado: '+v('precio'),'',
+        'IDENTIDAD VISUAL',
+        'Visual actual: '+v('visualActual'),
+        'Presencia deseada: '+v('presencia'),
+        'Estilo imaginado: '+v('estiloImaginado'),
+        'Inspiración: '+v('inspiracion'),'',
+        'TIEMPO Y DECISIÓN',
+        'Tiempo por semana: '+v('tiempo'),
+        'Tipo de ayuda que prefiero: '+v('ayuda'),
+        'Inversión realista ahora: '+v('inversion'),
+        'Para que la consulta valga la pena necesito resolver: '+v('valorConsulta'),
+        'Quiero tener claro al terminar: '+v('claroFinal'),'',
+        'Ya puedo coordinar mi consulta de 60 minutos.'
+      ];
+      return lines.join('\n').replace(/\s+\n/g,'\n').trim();
+    }
+    function generateFinal(){
+      expedienteText=buildExpediente();
+      byId('finalSummary').textContent=expedienteText;
+      byId('waBtn').href='https://wa.me/'+CONFIG.whatsappNumber+'?text='+encodeURIComponent(expedienteText);
+      byId('calBtn').href=CONFIG.calendarUrl || '#';
+      byId('calendarNote').textContent='Después de enviar tu expediente por WhatsApp, agenda tu consulta en el calendario.';
+      showStep(steps.length-1);
+    }
+    async function copyExpediente(){
+      try{await navigator.clipboard.writeText(expedienteText); byId('copyBtn').textContent='Copiado'; setTimeout(()=>byId('copyBtn').textContent='Copiar expediente',1600)}
+      catch(e){alert('No se pudo copiar automáticamente. Mantén presionado el texto del expediente y cópialo manualmente.')}
+    }
+    window.goNext=goNext; window.goPrev=goPrev; window.copyExpediente=copyExpediente;
+    document.addEventListener('DOMContentLoaded',()=>showStep(0));
+    showStep(0);
+  </script>
+</body>
+</html>
